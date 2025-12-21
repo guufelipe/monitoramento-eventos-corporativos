@@ -1,0 +1,20 @@
+# Ambientes Virtuais
+env/
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# Dados (Segurança e Tamanho)
+# Ignora tudo dentro da pasta data, exceto um arquivo .gitkeep se existir
+data/*
+!data/.gitkeep
+
+# Arquivos de sistema/IDE
+.DS_Store
+.vscode/
