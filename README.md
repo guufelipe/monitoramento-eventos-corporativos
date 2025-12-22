@@ -14,7 +14,7 @@ O objetivo é consolidar múltiplas fontes de dados em uma visão unificada da o
 
 Estrutura atual deste repositório:
 
-📁 projeto/
+📁 monitoramento-eventos-corporativos/
 ├── 📁 .venv/
 │   └── (ambiente virtual Python)
 │
@@ -81,9 +81,7 @@ Este projeto foi otimizado para ser executado diretamente na nuvem via **Google 
 
 Você pode visualizar e executar o notebook interativo clicando no botão abaixo:
 
-[![Abra no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1X_DgVNSpyInp6udPc25NyNQdYNg2bwh3?usp=sharing)
-
-> **Link direto:** [Acessar Notebook no Google Colab](https://colab.research.google.com/drive/1X_DgVNSpyInp6udPc25NyNQdYNg2bwh3?usp=sharing)
+> **Link:** [Acessar Notebook no Google Colab](https://colab.research.google.com/drive/1X_DgVNSpyInp6udPc25NyNQdYNg2bwh3?usp=sharing)
 
 **Instruções:**
 1. Clique no link acima para abrir o notebook.
