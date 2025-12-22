@@ -11,8 +11,17 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dados (Segurança e Tamanho)
-# Ignora tudo dentro da pasta data, exceto um arquivo .gitkeep se existir
-data/*
+# Ignora arquivos de dados brutos pesados
+data/*.json
+data/*.csv
+data/*.txt
+data/*.sql
+data/*.db
+
+# PERMITE o arquivo zipado
+!data/dados.zip
+
+# Mantém o gitkeep se houver
 !data/.gitkeep
 
 # Arquivos de sistema/IDE
