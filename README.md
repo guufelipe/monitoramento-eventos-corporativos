@@ -75,23 +75,21 @@ Estrutura atual deste repositório:
 
 ## Como executar
 
-1. Clonar o repositório:
+Este projeto foi otimizado para ser executado diretamente na nuvem via **Google Colab**. Isso garante que todas as dependências e o ambiente de execução estejam corretos, sem necessidade de instalações locais.
 
-```bash
-git clone https://github.com/seu-usuario/monitoramento-eventos-corporativos.git
-cd monitoramento-eventos-corporativos
-```
+### ☁️ Execução Rápida (Google Colab)
 
-2. Instalar dependências:
+Você pode visualizar e executar o notebook interativo clicando no botão abaixo:
 
-```bash
-pip install -r requirements.txt
-```
+[![Abra no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1X_DgVNSpyInp6udPc25NyNQdYNg2bwh3?usp=sharing)
 
-3. Executar o notebook principal:
+> **Link direto:** [Acessar Notebook no Google Colab](https://colab.research.google.com/drive/1X_DgVNSpyInp6udPc25NyNQdYNg2bwh3?usp=sharing)
 
-- Abra `notebooks/analise_logs.ipynb` e execute as células na ordem.
-- A célula de configuração do ambiente carrega todas as bibliotecas necessárias.
+**Instruções:**
+1. Clique no link acima para abrir o notebook.
+2. Certifique-se de estar logado em uma conta Google.
+3. No menu superior, clique em **Ambiente de execução** > **Executar tudo** (ou *Runtime* > *Run all*).
+4. O script processará os dados e salvará o arquivo final (`logs_processados_2024.csv`) na estrutura de arquivos do Colab.
 
 ---
 
